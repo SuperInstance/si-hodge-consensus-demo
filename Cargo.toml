@@ -1,0 +1,8 @@
+[package]
+name = "si-hodge-consensus-demo"
+version = "0.1.0"
+edition = "2021"
+description = "Hodge decomposition for agent disagreements — proving disagreements decompose into gradient (resolvable) + curl (cyclic) + harmonic (irreconcilable)"
+license = "MIT"
+
+[dependencies]
